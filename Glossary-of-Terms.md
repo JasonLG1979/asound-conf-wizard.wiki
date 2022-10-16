@@ -21,7 +21,7 @@ For applications that are not latency sensitive, like general Playback and unmon
 ### Sample Rate Converters
 Sample Rate Converters are subjective. One person may not be able to tell the difference between then and another may at least *think* they can.
 
-Sample Rate Converters will **NEVER** improve Audio fidelity, but they are a necessary evil that allows Devices play Audio that they normally would not be able to. If the source matches the Devices configuration the Sample Rate Converter is bypassed.
+Sample Rate Converters will **NEVER** improve Audio fidelity, but they are a necessary evil that allows Devices to play Audio that they normally would not be able to. If the source matches the Devices configuration the Sample Rate Converter is bypassed.
 
 The default ALSA Sample Rate Converter is pretty poor. You can install Higher Quality Converters on Debian based Systems with:
 ```
