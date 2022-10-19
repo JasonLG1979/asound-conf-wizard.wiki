@@ -14,9 +14,9 @@ Up/Down sampling **NEVER** results in higher Audio fidelity then the original Sa
 ### CHANNELS: The Channel Counts that the Device supports
 This can be any number of Channel Counts in `[1 - 255]`
 ### BUFFER TIME MS: The Buffer size of the in milliseconds
-This can be any number of milliseconds in `[5 - 500]`
+This can be any number of milliseconds in `[5 - 1000]`
 
-For applications that are not latency sensitive, like general Playback and unmonitored Capture, it's generally advised to pick the largest buffer you can. A small Buffer will consume more CPU cycles and can cause Audio dropouts and glitches.
+For applications that are not latency sensitive, like general Playback and unmonitored Capture, it's generally advised to pick a buffer size of around 500ms. A small Buffer will consume more CPU cycles and can cause Audio dropouts and glitches.
 ### Sample Rate Converters
 Sample Rate Converters are subjective. One person may not be able to tell the difference between then and another may at least *think* they can.
 
