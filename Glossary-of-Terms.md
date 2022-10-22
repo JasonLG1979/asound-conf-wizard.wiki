@@ -1,5 +1,5 @@
 ### CARD:, DEV: The Playback or Capture Device
-`asound-conf-wizard` supports `hw` (Hardware), Devices for Playback and Capture, although not all devices are Software mixable or have their own mixer builtin. Devices that are not Software mixable and lack a builtin mixer can not be concurrently accessed. Basically what that means is that only one application at a time can send audio to the Device at a time.
+`asound-conf-wizard` supports `hw` (Hardware), Devices for Playback and Capture, although not all devices are Software mixable.
 
 ### FORMATS: The Formats that the Device supports
 `asound-conf-wizard` supports the Formats supported by `dmix` and `dsnoop`, which are `U8` and depending on the platform either the `LE` or `BE` varants of `S16`, `S24_3`, `S24` and `S32`. All other Formats are ignored.
