@@ -1,5 +1,7 @@
 ### CARD:, DEV: The Playback or Capture Device
-`asound-conf-wizard` supports `hw` (Hardware), Devices for Playback and Capture, although not all devices are Software mixable.
+`asound-conf-wizard` supports `hw` (Hardware), Devices for Playback and Capture.
+
+**Not all `hw` Devices are software mixable. Some Devices do NOT support dmix/dsnoop supported formats and others *claim* to be `hw` devices but are actually `hw` devices behind `plug` plugins.** 
 
 ### FORMATS: The Formats that the Device supports
 `asound-conf-wizard` supports the Formats supported by `dmix` and `dsnoop`, which are `U8` and depending on the platform either the `LE` or `BE` varants of `S16`, `S24_3`, `S24` and `S32`. All other Formats are ignored.
