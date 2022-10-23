@@ -57,7 +57,7 @@ cargo-deb --profile default
 A `asound-conf-wizard` .deb will be in `./target/debian/`
 ### Cross-Compile
 #### Install Docker
-Follow the [instructions here](https://docs.docker.com/engine/install/debian/) to install Docker on Debian.
+Follow the [instructions here](https://docs.docker.com/engine/install/) to install Docker.
 #### Clone the repo
 ```
 git clone https://github.com/JasonLG1979/asound-conf-wizard.git
